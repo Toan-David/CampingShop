@@ -30,6 +30,9 @@
             <li class="nav-item">
               <RouterLink class="nav-link" to="/warranty">Bảo Hành</RouterLink>
             </li>
+            <li class="nav-item">
+              <RouterLink class="nav-link" to="/admin">Trang Quản trị</RouterLink>
+            </li>
           </ul>
           <form class="d-flex align-items-center flex-nowrap">
             <!-- Hiển thị user đã đăng nhập -->
